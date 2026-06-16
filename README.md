@@ -97,7 +97,7 @@ The solution supports customer risk scoring, segmentation, and proactive retenti
 
 ### Model Performance
 
-- Achieved predictive accuracy of 85–92% across evaluated churn models.
+- Achieved predictive accuracy of around 85% across evaluated churn models.
 - Improved model performance through feature engineering, hyperparameter tuning, and class balancing techniques.
 - Achieved strong precision-recall performance for identifying high-risk customer segments.
 - Evaluated models using Accuracy, Precision, Recall, F1-Score, ROC-AUC, and Confusion Matrix analysis.
